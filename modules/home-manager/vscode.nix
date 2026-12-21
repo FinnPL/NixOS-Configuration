@@ -16,8 +16,6 @@
       #ms-azuretools.vscode-containers
       ms-vscode-remote.remote-containers
       github.vscode-github-actions
-      github.copilot
-      github.copilot-chat
       github.vscode-pull-request-github
       #eamdio.gitlens
       jnoortheen.nix-ide

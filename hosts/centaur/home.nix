@@ -21,6 +21,7 @@
     ../../modules/home-manager/thunderbird.nix
     ../../modules/home-manager/python.nix
     ../../modules/home-manager/cli-tools.nix
+    ../../modules/home-manager/homelab.nix
     ../../modules/home-manager/discord.nix
     ../../modules/home-manager/neovim.nix
     ../../modules/home-manager/rust.nix

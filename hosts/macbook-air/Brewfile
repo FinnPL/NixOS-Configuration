@@ -1,0 +1,85 @@
+# CLI tools
+brew "git"
+brew "gh"
+brew "wget"
+brew "fastfetch"
+brew "btop"
+brew "htop"
+brew "ripgrep"
+brew "fd"
+brew "yq"
+brew "watch"
+brew "ncdu"
+
+# Development
+brew "python"
+brew "node"
+brew "go"
+brew "alejandra"
+brew "uv"
+cask "claude-code"
+cask "visual-studio-code"
+cask "ghostty"
+cask "termius"
+cask "docker-desktop"
+
+# Kubernetes (kubectl, talosctl, helm, ... come from Home Manager: modules/home-manager/homelab)
+
+# Infrastructure
+brew "hashicorp/tap/terraform", trusted: true
+brew "ansible"
+brew "sshpass"
+brew "awscli"
+cask "tailscale-app"
+
+# MCP servers for Claude Code
+brew "terraform-mcp-server"
+brew "kubernetes-mcp-server"
+
+# Linting and scanning
+brew "pre-commit"
+cask "terraform-linters/tap/tflint", trusted: true
+brew "trivy"
+brew "gitleaks"
+brew "actionlint"
+brew "shellcheck"
+
+# Security and network
+brew "nmap"
+brew "mtr"
+brew "iperf3"
+brew "wireguard-tools"
+brew "openssh"  # YubiKey support for SSH
+brew "ykman"
+brew "mas"  # installs App Store apps, needed for WireGuard
+mas "WireGuard", id: 1451685025
+cask "wireshark-app"
+# cask "metasploit"  # disabled in Homebrew, can't be installed
+
+# Apps
+cask "firefox"
+cask "thunderbird"
+cask "vlc"
+cask "protonvpn"
+
+# 3D and CAD
+cask "bambu-studio"
+cask "blender"
+cask "autodesk-fusion"
+
+# Messengers
+cask "signal"
+cask "whatsapp"
+cask "threema"
+
+# Writing & learning
+cask "mactex"
+cask "zotero"
+cask "anki"
+
+# Mac utilities
+cask "stats"
+cask "keka"
+cask "keepingyouawake"
+cask "grandperspective"
+cask "syntax-highlight"
