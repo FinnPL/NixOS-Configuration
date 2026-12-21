@@ -21,6 +21,12 @@
 
     nixcord.url = "github:kaylorben/nixcord";
 
+    # Homelab access (kubectl, talosctl, ssh, Vault): homeManagerModules.default
+    homelab = {
+      url = "github:FinnPL/Homelab-Setup?dir=access";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     hyprland.url = "github:hyprwm/Hyprland";
     hyprland-plugins = {
       url = "github:hyprwm/Hyprland-Plugins";
@@ -70,6 +76,11 @@
     };
     wallpaperPath = wallpaperPath;
     nixosConfigurations = nixpkgs.lib.genAttrs ["centaur" "orthrus"] mkHost;
+    homeConfigurations."fpl@macbook-air" = inputs.home-manager.lib.homeManagerConfiguration {
+      pkgs = nixpkgs.legacyPackages.aarch64-darwin;
+      extraSpecialArgs = {inherit inputs;};
+      modules = [./hosts/macbook-air/home.nix];
+    };
     formatter.x86_64-linux = nixpkgs.legacyPackages.x86_64-linux.alejandra;
   };
 }

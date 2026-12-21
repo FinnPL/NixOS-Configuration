@@ -17,6 +17,7 @@
     ../../modules/home-manager/vscode.nix
     ../../modules/home-manager/zsh.nix
     ../../modules/home-manager/cli-tools.nix
+    ../../modules/home-manager/homelab.nix
     ../../modules/home-manager/discord.nix
     (import ../../modules/hyprland/hyprland-config.nix {
       # Samsung (left) -> AOC (middle, 144Hz) -> Dell (right)

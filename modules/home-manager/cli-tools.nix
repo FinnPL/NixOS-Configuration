@@ -3,6 +3,8 @@
   pkgs,
   ...
 }: {
+  imports = [./git.nix];
+
   home.packages = with pkgs; [
     git
     gh
@@ -14,14 +16,6 @@
     docker
     dysk
   ];
-
-  programs.git = {
-    enable = true;
-    settings.user = {
-      name = "FinnPL";
-      email = "contact@lippok.eu";
-    };
-  };
 
   programs.btop = {
     enable = true;
