@@ -254,16 +254,22 @@
       }
     },
     "homelab": {
-      "flake": false,
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
       "locked": {
-        "lastModified": 1797668954,
-        "narHash": "sha256-d9QTPF0rkYRVPqpen44C9BdTdFabpTEJj4332A0fgTc=",
+        "dir": "access",
+        "lastModified": 1797865839,
+        "narHash": "sha256-xMQO2AdXvnJLvaf4hsA0WUEN4wke/ZtiHWOkcCTgWzw=",
         "owner": "FinnPL",
         "repo": "Homelab-Setup",
-        "rev": "d8ac9eb7398fd7dda7218201d9caf052a9333d94",
+        "rev": "0db2cf99e3f6f8bfd9051b0ef0b72f11f13fbe55",
         "type": "github"
       },
       "original": {
+        "dir": "access",
         "owner": "FinnPL",
         "repo": "Homelab-Setup",
         "type": "github"
