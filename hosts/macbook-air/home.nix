@@ -16,6 +16,13 @@
     eval "$(/opt/homebrew/bin/brew shellenv)"
   '';
 
+  # Tailscale DNS stays off so the DoH profile (own DNS) works in split mode. macOS needs it
+  # on while an exit node is in use, or DNS breaks, so both switch together.
+  programs.zsh.initContent = ''
+    exit-on() { tailscale set --exit-node="''${1:-connector-aah1}" --accept-dns=true; }
+    exit-off() { tailscale set --exit-node= --accept-dns=false; }
+  '';
+
   home.file.".Brewfile".source =
     config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/NixOS-Configuration/hosts/macbook-air/Brewfile";
 
