@@ -261,11 +261,11 @@
       },
       "locked": {
         "dir": "access",
-        "lastModified": 1797865839,
-        "narHash": "sha256-xMQO2AdXvnJLvaf4hsA0WUEN4wke/ZtiHWOkcCTgWzw=",
+        "lastModified": 1797901670,
+        "narHash": "sha256-9+b6KSjmPGHOZsKBBTAWbv95BgzNFRtvhboI//T42ms=",
         "owner": "FinnPL",
         "repo": "Homelab-Setup",
-        "rev": "0db2cf99e3f6f8bfd9051b0ef0b72f11f13fbe55",
+        "rev": "6ad0ce1b5751416b3699c121885eb05d3d8c8dfb",
         "type": "github"
       },
       "original": {
