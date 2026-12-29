@@ -10,7 +10,14 @@
     ../../modules/home-manager/zsh.nix
     ../../modules/home-manager/git.nix
     ../../modules/home-manager/homelab.nix
+    ../../modules/home-manager/claude-eu.nix
   ];
+
+  programs.zsh.envExtra = ''
+    if [ -e /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh ]; then
+      . /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
+    fi
+  '';
 
   programs.zsh.profileExtra = ''
     eval "$(/opt/homebrew/bin/brew shellenv)"

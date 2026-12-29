@@ -94,6 +94,7 @@ Every host is built with the same `mkHost` helper in `flake.nix`, which wires in
 Located in `modules/home-manager/`:
 
 - **basics.nix** - Essential packages and settings
+- **claude-eu.nix** - `claude-eu`: Claude Code on Amazon Bedrock, EU routing, ZDR models only.
 - **cli-tools.nix** - Command-line utilities
 - **discord.nix** - Discord configuration
 - **firefox.nix** - Firefox with extensions
