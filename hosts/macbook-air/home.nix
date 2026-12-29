@@ -10,6 +10,7 @@
     ../../modules/home-manager/zsh.nix
     ../../modules/home-manager/git.nix
     ../../modules/home-manager/homelab.nix
+    ../../modules/home-manager/claude-eu.nix
   ];
 
   programs.zsh.envExtra = ''
